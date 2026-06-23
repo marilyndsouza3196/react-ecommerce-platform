@@ -1,16 +1,59 @@
-# React + Vite
+# React Ecommerce Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Modern ecommerce web application built using React and JavaScript, featuring product browsing, search, filtering, and dynamic cart management.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Product Listing Page (PLP)
+- Product Details Page (PDP)
+- Search functionality
+- Category filtering
+- Product sorting
+- Add to Cart
+- Quantity Increase / Decrease
+- Remove Item from Cart
+- Dynamic Cart Count
+- Item Subtotals
+- Grand Total Calculation
+- Empty Cart State
+- Shared State Management using Context API
+- Component-Based Architecture
+- React Router Navigation
 
-## React Compiler
+## 🛠 Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- JavaScript (ES6+)
+- React Router
+- Context API
+- CSS
+- Fake Store API
 
-## Expanding the ESLint configuration
+## 📚 Concepts Practiced
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- useState
+- useEffect
+- useMemo
+- useContext
+- Component Extraction
+- Conditional Rendering
+- Props & Props Destructuring
+- Shared State Management
+
+## 🔧 JavaScript Methods Used
+
+- map()
+- filter()
+- find()
+- reduce()
+
+## 🚀 Future Improvements
+
+- Local Storage Persistence
+- Responsive Design
+- UI Enhancements
+- Checkout Flow
+
+---
+
+Built as part of my React learning journey to strengthen component architecture, state management, and frontend development fundamentals.
