@@ -1,0 +1,40 @@
+
+import { useState } from 'react';
+import './App.css'
+import ProductCard from './ProductCard';
+
+function App() {
+  const products = [ { id: 1, name: "Apple",volume:4, price: 20 }, { id: 2, name: "Mango",volume:5, price: 30 }, { id: 3, name: "Banana",volume:6, price: 20 }, { id: 4, name: "Pear",volume:7, price: 50 }, { id: 5, name: "Grapes",volume:3, price: 60 } ];
+  const[selectedProduct , setSelectedProduct]= useState(null);
+  const[sortOrder, setSortOrder] = useState(null);
+  const [searchTerm, setSearchTerm] = useState("");
+  const filteredProducts = products.filter((product)=>{
+    return product.name.toLowerCase().includes(searchTerm.toLowerCase());
+  })
+  
+  const sortedProducts = [...filteredProducts].sort((a,b)=>{
+    if(sortOrder==="high") return a.price - b.price ;
+    if(sortOrder==="low") return b.price - a.price;
+    return 0;
+  });
+
+  return (
+    <>
+    <input type="search" value={searchTerm} onChange={(e)=>{setSearchTerm(e.target.value)}}/>
+    <select onChange={(e)=>{setSortOrder(e.target.value)}}>
+      <option value="">Sort</option>
+      <option value="high">Low to High</option>
+      <option value="low">High to Low</option>
+    </select>
+
+    {selectedProduct&&<h2> Selected:   {selectedProduct} </h2>}
+    <div className='m-card-list-prod'> 
+        {sortedProducts.map((product)=>(
+           <ProductCard key={product.id} product={product} setSelectedProduct={setSelectedProduct} selectedProduct={selectedProduct}></ProductCard>
+        ))}
+    </div>
+    </>
+  )
+}
+
+export default App
